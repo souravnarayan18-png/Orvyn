@@ -1,138 +1,100 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#070b14" />
-  <meta name="description" content="Andronex Studio builds intelligent software, AI experiences and useful digital products. Discover Orvyn and the next generation of tools." />
-  <title>Andronex Studio — Building Intelligence. Shaping Tomorrow.</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b14">
+  <meta name="description" content="Meet Orvyn, an intelligent AI assistant by Andronex Studio. Start with a limited free trial.">
+  <title>Orvyn AI | Andronex Studio</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090b14;--panel:#101421;--panel2:#151b2b;--line:#252d40;--text:#f3f5fb;--muted:#929bb0;--accent:#8b7cff;--accent2:#5e50d9;--green:#55d6a4}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#292252 0,transparent 48%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;min-height:100vh}
+    button,input{font:inherit}button{cursor:pointer}.shell{max-width:1120px;margin:auto;padding:0 20px}
+    header{height:72px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+    .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--text)}.logo{width:36px;height:36px;border-radius:12px;background:linear-gradient(145deg,#a69aff,#5a4bd1);display:grid;place-items:center;font-weight:900;color:white;box-shadow:0 5px 24px #7767ff55}.brand-name{font-weight:750;letter-spacing:.4px;font-size:18px}.brand-sub{font-size:9px;letter-spacing:1.6px;color:var(--muted);display:block;margin-top:-3px}
+    .header-right{display:flex;align-items:center;gap:10px}.trial-pill{font-size:12px;color:#b6f5df;border:1px solid #55d6a444;background:#55d6a411;padding:6px 10px;border-radius:99px}.guest{font-size:12px;color:var(--muted)}
+    main{padding:62px 0 36px}.hero{text-align:center;max-width:760px;margin:0 auto 35px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#c5bcff;background:#8b7cff18;border:1px solid #8b7cff35;border-radius:99px;padding:7px 12px;font-size:12px}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green)}h1{font-size:clamp(36px,7vw,64px);line-height:1.04;letter-spacing:-2.5px;margin:20px 0 14px}.gradient{background:linear-gradient(95deg,#fff,#b9adff 55%,#8a7aff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:16px;max-width:560px;margin:0 auto}
+    .app{max-width:850px;margin:0 auto;background:linear-gradient(180deg,#151a2a,#0f1320);border:1px solid #333b55;border-radius:22px;overflow:hidden;box-shadow:0 25px 90px #0008}
+    .app-top{display:flex;justify-content:space-between;align-items:center;padding:15px 18px;border-bottom:1px solid var(--line);background:#ffffff04}.app-title{display:flex;align-items:center;gap:10px;font-weight:650}.mini-logo{width:29px;height:29px;border-radius:10px;background:linear-gradient(145deg,#a69aff,#5a4bd1);display:grid;place-items:center;font-size:13px;font-weight:900}.usage{font-size:12px;color:var(--muted)}.usage strong{color:#d6d0ff}
+    .chat{height:390px;overflow-y:auto;padding:26px clamp(15px,4vw,34px);display:flex;flex-direction:column;gap:18px}.welcome{text-align:center;margin:auto;max-width:440px}.orb{width:58px;height:58px;border-radius:20px;margin:0 auto 16px;background:radial-gradient(circle at 30% 25%,#d8d0ff,#7868f0 55%,#393080);box-shadow:0 0 45px #8172ff55;display:grid;place-items:center;font-size:25px}.welcome h2{font-size:22px;margin:0 0 7px}.welcome p{font-size:13px;color:var(--muted);margin:0}.suggestions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}.suggestion{background:#ffffff08;color:#c9cde0;border:1px solid var(--line);padding:8px 11px;border-radius:12px;font-size:12px}.suggestion:hover{border-color:#8b7cff88;background:#8b7cff12}
+    .message{max-width:82%;padding:12px 15px;border-radius:16px;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}.message.user{align-self:flex-end;background:linear-gradient(135deg,#6558d9,#5145b9);border-bottom-right-radius:5px}.message.assistant{align-self:flex-start;background:#1b2233;border:1px solid #2b344a;border-bottom-left-radius:5px}.message .who{display:block;font-size:10px;letter-spacing:.7px;color:#b9b0ff;margin-bottom:5px;font-weight:700}
+    .composer-wrap{padding:14px 16px 16px;border-top:1px solid var(--line);background:#0c101b}.composer{display:flex;gap:10px;align-items:center;background:#171d2c;border:1px solid #303951;border-radius:15px;padding:7px 8px 7px 14px}.composer:focus-within{border-color:#8b7cff99;box-shadow:0 0 0 3px #8b7cff15}.composer input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--text);padding:9px 0}.composer input::placeholder{color:#727d94}.send{width:40px;height:40px;border:0;border-radius:12px;background:linear-gradient(145deg,#9587ff,#6253df);color:white;font-size:18px}.send:disabled{opacity:.4;cursor:not-allowed}.fineprint{display:flex;justify-content:space-between;gap:10px;color:#737e94;font-size:10px;padding:9px 4px 0}.below{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;max-width:850px;margin:22px auto 0}.feature{border:1px solid #ffffff12;background:#ffffff05;border-radius:15px;padding:16px}.feature b{font-size:13px}.feature p{font-size:12px;color:var(--muted);margin:5px 0 0}.notice{max-width:850px;margin:15px auto 0;color:#8f99ad;font-size:11px;text-align:center}.notice strong{color:#c5bcff}
+    footer{border-top:1px solid #ffffff12;margin-top:55px;padding:22px 0;color:#737e94;font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.footer-brand{color:#b9b0ff}
+    .modal-backdrop{position:fixed;inset:0;background:#03040bd9;display:none;place-items:center;padding:20px;z-index:5}.modal-backdrop.show{display:grid}.modal{max-width:390px;width:100%;background:#151a29;border:1px solid #343d56;border-radius:18px;padding:23px;box-shadow:0 25px 80px #000a}.modal h3{margin:0 0 8px}.modal p{color:var(--muted);font-size:13px}.modal button{width:100%;border:0;border-radius:11px;padding:12px;background:var(--accent2);color:white;font-weight:650;margin-top:8px}
+    @media(max-width:600px){.shell{padding:0 13px}header{height:62px}.guest{display:none}main{padding:42px 0 25px}h1{letter-spacing:-1.6px}.hero p{font-size:14px}.app{border-radius:17px}.chat{height:430px;padding:20px 13px}.below{grid-template-columns:1fr;gap:9px}.feature{padding:13px}.fineprint{font-size:9px}.message{max-width:91%}footer{margin-top:35px}}
+  </style>
 </head>
 <body>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
-  <header class="site-header">
-    <a class="brand" href="#" aria-label="Andronex Studio home">
-      <span class="brand-mark"><span></span><span></span><span></span></span>
-      <span>ANDRONEX<span class="brand-light"> STUDIO</span></span>
-    </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav class="nav" id="mainNav">
-      <a href="#products">Products</a>
-      <a href="#about">About</a>
-      <a href="#vision">Our vision</a>
-      <a class="nav-cta" href="#products">Explore products <span>↗</span></a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero section-wrap">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span> INDEPENDENT TECHNOLOGY STUDIO</div>
-        <h1>Building intelligence.<br><span>Shaping tomorrow.</span></h1>
-        <p class="hero-text">We create thoughtful digital products that bring AI, creativity and productivity together. Built with curiosity. Designed for real-world use.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#products">Explore our products <span>↗</span></a>
-          <a class="button button-quiet" href="#about">Discover Andronex</a>
-        </div>
-        <div class="hero-note"><span class="note-line"></span> Independent ideas. Practical technology. Continuous progress.</div>
-      </div>
-      <div class="hero-visual" aria-label="Abstract glowing geometric technology illustration">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="core">
-          <div class="core-shape"></div>
-          <div class="core-glint"></div>
-        </div>
-        <div class="float-card card-top"><span class="mini-dot"></span> INTELLIGENCE</div>
-        <div class="float-card card-bottom"><span class="wave-icon">⌁</span> BUILT TO EXPLORE</div>
-        <div class="visual-cross cross-one">+</div><div class="visual-cross cross-two">+</div>
-      </div>
-    </section>
-
-    <section class="ticker" aria-label="Studio focus areas">
-      <div class="ticker-track"><span>ARTIFICIAL INTELLIGENCE</span><i>✳</i><span>CREATIVE TECHNOLOGY</span><i>✳</i><span>DIGITAL PRODUCTS</span><i>✳</i><span>PRODUCTIVITY</span><i>✳</i><span>ARTIFICIAL INTELLIGENCE</span><i>✳</i><span>CREATIVE TECHNOLOGY</span></div>
-    </section>
-
-    <section class="section-wrap products-section" id="products">
-      <div class="section-heading">
-        <div><div class="eyebrow">THE ECOSYSTEM</div><h2>Ideas turned into <span>products.</span></h2></div>
-        <p>Explore the tools and experiments taking shape at Andronex Studio.</p>
-      </div>
-      <article class="product-card featured">
-        <div class="product-info">
-          <div class="product-kicker"><span class="product-symbol">◈</span> FEATURED PRODUCT</div>
-          <h3>Orvyn</h3>
-          <p class="product-tagline">Your AI workspace for thinking, creating and exploring.</p>
-          <p class="product-description">A multi-model AI assistant bringing conversations, creative tools and interactive experiences into one place.</p>
-          <div class="product-pills"><span>Multi-model AI</span><span>Image creation</span><span>Interactive tools</span></div>
-          <div class="product-actions">
-            <a class="button button-primary" href="https://andronexstudio.netlify.app/" target="_blank" rel="noreferrer">Discover Orvyn <span>↗</span></a>
-            <a class="text-link" href="#download">Download information <span>→</span></a>
+  <div class="shell">
+    <header>
+      <a class="brand" href="#" aria-label="Orvyn home"><div class="logo">O</div><div><span class="brand-name">orvyn</span><span class="brand-sub">BY ANDRONEX STUDIO</span></div></a>
+      <div class="header-right"><span class="trial-pill">● Free trial</span><span class="guest">Guest session</span></div>
+    </header>
+    <main>
+      <section class="hero">
+        <span class="eyebrow"><span class="dot"></span> Your intelligent assistant</span>
+        <h1>Think beyond.<br><span class="gradient">Ask Orvyn.</span></h1>
+        <p>A focused AI experience for ideas, learning and problem-solving. Start instantly with a limited free guest trial.</p>
+      </section>
+      <section class="app" aria-label="Orvyn chat">
+        <div class="app-top"><div class="app-title"><div class="mini-logo">O</div> Orvyn <span style="color:#8e97ad;font-weight:400;font-size:11px">AI</span></div><div class="usage" id="usage">Trial: <strong>5 / 5 messages</strong></div></div>
+        <div class="chat" id="chat" aria-live="polite">
+          <div class="welcome" id="welcome"><div class="orb">✦</div><h2>What’s on your mind?</h2><p>Ask a question, explore an idea or get help with something you're building.</p>
+            <div class="suggestions"><button class="suggestion" data-prompt="Explain a difficult concept in simple terms.">Explain a concept</button><button class="suggestion" data-prompt="Help me brainstorm a useful app idea.">Brainstorm ideas</button><button class="suggestion" data-prompt="Help me make a focused study plan for today.">Plan my day</button></div>
           </div>
         </div>
-        <div class="orvyn-preview">
-          <div class="preview-top"><span class="preview-logo">◈ ORVYN</span><span class="preview-mode">ORVYN FAST <b></b></span></div>
-          <div class="preview-greeting">What would you like<br>to create today?</div>
-          <div class="preview-prompt">Ask anything, explore an idea... <span>↑</span></div>
-          <div class="preview-tools"><span>✦ Create</span><span>⌘ Research</span><span>◉ Explore</span></div>
-          <div class="preview-orb"></div>
-        </div>
-      </article>
-
-      <div class="product-grid">
-        <article class="small-product">
-          <div class="small-product-top"><span class="small-icon">↗</span><span class="availability">IN DEVELOPMENT</span></div>
-          <h3>Growpro</h3><p>A productivity companion designed to organise tasks, study plans and progress.</p>
-          <span class="product-type">PRODUCTIVITY</span>
-        </article>
-        <article class="small-product">
-          <div class="small-product-top"><span class="small-icon">▦</span><span class="availability">AVAILABLE / EXPERIMENTAL</span></div>
-          <h3>GoStock</h3><p>A practical stock and portfolio-tracking project built around accessible insights.</p>
-          <span class="product-type">FINANCE TOOLS</span>
-        </article>
-        <article class="small-product product-soon">
-          <div class="small-product-top"><span class="small-icon">✳</span><span class="availability">EXPLORING</span></div>
-          <h3>More is taking shape.</h3><p>New concepts, prototypes and experiments are part of the journey.</p>
-          <span class="product-type">COMING NEXT</span>
-        </article>
+        <div class="composer-wrap"><form class="composer" id="form"><input id="prompt" maxlength="2000" autocomplete="off" placeholder="Message Orvyn..." aria-label="Message Orvyn"><button class="send" id="send" aria-label="Send message" type="submit">↑</button></form><div class="fineprint"><span>Guest trial · 5 messages per browser</span><span>Don't share sensitive information</span></div></div>
+      </section>
+      <div class="below">
+        <div class="feature"><b>✦ Thoughtful assistance</b><p>Get help exploring questions and developing ideas.</p></div>
+        <div class="feature"><b>◈ Simple by design</b><p>A clean, distraction-light interface that works on mobile.</p></div>
+        <div class="feature"><b>⌁ Start as a guest</b><p>No account needed for this initial trial experience.</p></div>
       </div>
-    </section>
-
-    <section class="about-section" id="about">
-      <div class="section-wrap about-grid">
-        <div><div class="eyebrow">WHO WE ARE</div><h2>Small studio.<br><span>Big curiosity.</span></h2></div>
-        <div class="about-copy"><p>Andronex Studio is an independent technology studio focused on building useful software and exploring what emerging technology can make possible.</p><p>We believe good products come from experimentation, iteration and a clear understanding of the people using them.</p><a class="text-link" href="#vision">What drives us <span>→</span></a></div>
-      </div>
-    </section>
-
-    <section class="vision-section section-wrap" id="vision">
-      <div class="eyebrow">OUR APPROACH</div>
-      <h2>Build with purpose.<br><span>Improve without stopping.</span></h2>
-      <div class="principles">
-        <div><span>01</span><h3>Useful over noisy</h3><p>Features should solve real problems, not simply fill a screen.</p></div>
-        <div><span>02</span><h3>Curiosity in motion</h3><p>We experiment, learn and refine ideas through building.</p></div>
-        <div><span>03</span><h3>Technology for people</h3><p>Powerful tools should feel approachable and practical.</p></div>
-      </div>
-    </section>
-
-    <section class="download-section section-wrap" id="download">
-      <div class="download-panel">
-        <div><div class="eyebrow">TAKE ORVYN WITH YOU</div><h2>Meet Orvyn on<br><span>your own terms.</span></h2><p>Explore the Android experience and follow updates as Orvyn evolves.</p></div>
-        <div class="download-actions"><a class="button button-primary" href="https://andronexstudio.netlify.app/" target="_blank" rel="noreferrer">Visit Orvyn <span>↗</span></a><span class="download-note">Android download link can be added here when the release URL is final.</span></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="section-wrap footer-inner">
-      <a class="brand" href="#"><span class="brand-mark"><span></span><span></span><span></span></span><span>ANDRONEX<span class="brand-light"> STUDIO</span></span></a>
-      <span class="footer-tagline">Building Intelligence. Shaping Tomorrow.</span>
-      <span class="copyright">© <span id="year"></span> Andronex Studio</span>
-    </div>
-  </footer>
-  <script src="script.js"></script>
+      <p class="notice"><strong>Phase 1 preview:</strong> The interface and trial counter work locally. Connect the secure Orvyn backend in Phase 2 to enable real AI responses.</p>
+    </main>
+    <footer><span>© 2026 <span class="footer-brand">Andronex Studio</span>. All rights reserved.</span><span>Building Intelligence. Shaping Tomorrow.</span></footer>
+  </div>
+  <div class="modal-backdrop" id="limitModal" role="dialog" aria-modal="true" aria-labelledby="limitTitle">
+    <div class="modal"><h3 id="limitTitle">Your guest trial is complete</h3><p>You've used the 5-message preview available in this browser. The full Orvyn service will need an account or an expanded trial plan.</p><button id="closeModal">Got it</button></div>
+  </div>
+<script>
+(() => {
+  // This client-side counter is a prototype only. Enforce real limits on the backend.
+  const LIMIT = 5, KEY = 'orvyn_guest_trial_v1';
+  const chat = document.getElementById('chat'), welcome = document.getElementById('welcome');
+  const form = document.getElementById('form'), input = document.getElementById('prompt');
+  const send = document.getElementById('send'), usage = document.getElementById('usage');
+  const modal = document.getElementById('limitModal');
+  let used = Math.min(LIMIT, Math.max(0, Number(localStorage.getItem(KEY) || 0)));
+  function update() {
+    usage.innerHTML = `Trial: <strong>${LIMIT-used} / ${LIMIT} messages left</strong>`;
+    input.disabled = used >= LIMIT; send.disabled = used >= LIMIT;
+    input.placeholder = used >= LIMIT ? 'Guest trial completed' : 'Message Orvyn...';
+  }
+  function addMessage(role, text) {
+    if (welcome) welcome.remove();
+    const el = document.createElement('div');
+    el.className = `message ${role}`;
+    if (role === 'assistant') {
+      const who = document.createElement('span'); who.className = 'who'; who.textContent = 'ORVYN · PREVIEW'; el.appendChild(who);
+    }
+    el.appendChild(document.createTextNode(text)); chat.appendChild(el); chat.scrollTop = chat.scrollHeight;
+  }
+  function submit(text) {
+    const value = (text || input.value).trim();
+    if (!value) return;
+    if (used >= LIMIT) { modal.classList.add('show'); return; }
+    addMessage('user', value); input.value = '';
+    used++; localStorage.setItem(KEY, String(used)); update();
+    addMessage('assistant', 'The Orvyn interface is ready, but its AI engine has not been connected yet. Phase 2 will connect this chat to the secure Orvyn backend. Your message was not sent to an AI service.');
+    if (used >= LIMIT) setTimeout(() => modal.classList.add('show'), 350);
+  }
+  form.addEventListener('submit', e => { e.preventDefault(); submit(); });
+  document.querySelectorAll('[data-prompt]').forEach(btn => btn.addEventListener('click', () => submit(btn.dataset.prompt)));
+  document.getElementById('closeModal').addEventListener('click', () => modal.classList.remove('show'));
+  modal.addEventListener('click', e => { if (e.target === modal) modal.classList.remove('show'); });
+  update();
+})();
+</script>
 </body>
 </html>
